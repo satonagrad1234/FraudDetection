@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.joblib
+data/*.csv
+data/processed/
+results/predictions/
+catboost_info/
